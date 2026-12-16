@@ -71,7 +71,19 @@ install_live_stubs()
 
 # --- fake Live Object Model -------------------------------------------------
 
-class Param:
+class instance:
+    """Stand-in for Boost.Python.instance, the base of every real Live object;
+    the resolver reads attributes only from objects that have it in their MRO."""
+
+
+instance.__module__ = "Boost.Python"
+
+
+class LiveObject(instance):
+    """Base of the fake Live objects below (real ones derive from LomObject)."""
+
+
+class Param(LiveObject):
     def __init__(self, name, value, min=0.0, max=1.0):
         self.name = name
         self.value = value
@@ -79,33 +91,33 @@ class Param:
         self.max = max
 
 
-class MixerDevice:
+class MixerDevice(LiveObject):
     def __init__(self, volume=0.85, sends=(0.0, 0.0)):
         self.volume = Param("Track Volume", volume)
         self.panning = Param("Track Panning", 0.0, -1.0, 1.0)
         self.sends = [Param("Send %s" % chr(65 + i), v) for i, v in enumerate(sends)]
 
 
-class Device:
+class Device(LiveObject):
     def __init__(self, name, params):
         self.name = name
         self.class_name = name.replace(" ", "")
         self.parameters = [Param(n, v) for n, v in params]
 
 
-class Track:
+class Track(LiveObject):
     def __init__(self, name, sends=(0.0, 0.0), devices=()):
         self.name = name
         self.mixer_device = MixerDevice(sends=sends)
         self.devices = list(devices)
 
 
-class SongView:
+class SongView(LiveObject):
     def __init__(self, selected_track):
         self.selected_track = selected_track
 
 
-class Song:
+class Song(LiveObject):
     def __init__(self):
         self.tempo = 128.0
         self.tracks = [
@@ -127,7 +139,7 @@ class Song:
         return track
 
 
-class Application:
+class Application(LiveObject):
     def get_major_version(self):
         return 12
 

@@ -6,8 +6,13 @@
 # Roots: song, app, view.
 # A segment that starts with "_" is refused: LOM attributes never do, and
 # `__class__` / `__globals__` would reach arbitrary Python in Live's process.
+# Attributes are read only from Live objects (Boost.Python classes, measured in
+# Live 12.4: Song, Track, Base.Vector, ... all derive from Boost.Python.instance);
+# an index is allowed on those and on lists and tuples. The last segment may be
+# a plain value (float, str, bool), but the walk never continues through one,
+# so `song.name.format` or `song.tempo.real` reach no Python internals.
 # Every path, every {"$ref": ...} and every set/call target runs through
-# resolve(), so the check lives only there.
+# resolve(), so the checks live only there.
 # A set value or call argument of the form {"$ref": "<path>"} is replaced by
 # the LOM object at that path, for setters and methods that want a Live
 # object (RoutingType, DeviceParameter, Clip) instead of a plain value.
@@ -26,6 +31,12 @@ def _root(cs, song, name):
     raise ValueError("unknown root %r — use one of %s" % (name, ", ".join(ROOTS)))
 
 
+def _is_live(obj):
+    """True for Live's own objects (Boost.Python instances), not for str, float,
+    dict, functions or other plain Python objects."""
+    return any(c.__name__ == "instance" and c.__module__ == "Boost.Python" for c in type(obj).__mro__)
+
+
 def resolve(cs, song, path):
     """Walk an LOM path. Returns (parent, last_segment, current)."""
     parts = [p for p in path.split(".") if p != ""]
@@ -36,10 +47,15 @@ def resolve(cs, song, path):
     for seg in parts[1:]:
         if seg.startswith("_"):
             raise ValueError("path segment %r not allowed: segments starting with '_' are not part of the LOM" % seg)
-        parent, last = cur, seg
         if seg.lstrip("-").isdigit():
+            if not (_is_live(cur) or isinstance(cur, (list, tuple))):
+                raise ValueError("cannot index into %s at %r" % (type(cur).__name__, seg))
+            parent, last = cur, seg
             cur = cur[int(seg)]
         else:
+            if not _is_live(cur):
+                raise ValueError("cannot read %r on %s: only Live objects have attributes here" % (seg, type(cur).__name__))
+            parent, last = cur, seg
             cur = getattr(cur, seg)
     return parent, last, cur
 

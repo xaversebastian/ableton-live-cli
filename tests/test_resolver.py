@@ -13,7 +13,7 @@ from _support import Application, InlineCS, Song
 from TechnoMCP import resolver
 
 
-class FloatOnly:
+class FloatOnly(_support.LiveObject):
     """Like many Live properties: the setter rejects ints with a TypeError."""
 
     def __init__(self):
@@ -45,7 +45,7 @@ class FloatOnly:
         raise ValueError("value out of range")
 
 
-class DeadRef:
+class DeadRef(_support.LiveObject):
     """Live raises RuntimeError on attributes of objects that were deleted."""
 
     index = 4
@@ -55,7 +55,7 @@ class DeadRef:
         raise RuntimeError("Dead object")
 
 
-class LongRepr:
+class LongRepr(_support.LiveObject):
     visible = 1
     _hidden = 2
 
@@ -103,7 +103,7 @@ class PathWalkingTests(ResolverTestCase):
             ("song.tracks.0.mixer_device.no_such", AttributeError, "no_such"),
             ("song.tracks.3.name", IndexError, "out of range"),
             ("song.tracks.-4.name", IndexError, "out of range"),
-            ("song.tempo.0", TypeError, "not subscriptable"),
+            ("song.tempo.0", ValueError, "cannot index into float"),
         )
         for path, exc, message in cases:
             with self.subTest(path=path):
@@ -134,9 +134,38 @@ class UnderscoreSegmentTests(ResolverTestCase):
         with self.assertRaisesRegex(ValueError, "not allowed"):
             resolver.op_call(self.cs, self.song, "song.create_midi_track", [{"$ref": "song.tracks.0.__dict__"}])
 
+    def test_attributes_are_read_only_on_live_objects(self):
+        """Names without underscore (format, real, gi_frame, f_globals, co_*) on a
+        plain Python value would reach internals; the walk stops at the value."""
+        for path in ("song.name.format", "song.tempo.real", "song.tracks.0.name.format_map",
+                     "song.tracks.0.name.upper", "song.tracks.append", "song.tracks.0.devices.copy",
+                     "song.tempo.as_integer_ratio"):
+            with self.subTest(path=path):
+                self.song.name = "SET"
+                with self.assertRaisesRegex(ValueError, "cannot (read|index)"):
+                    self.get(path)
+                with self.assertRaisesRegex(ValueError, "cannot (read|index)"):
+                    resolver.op_call(self.cs, self.song, path, [])
+                with self.assertRaisesRegex(ValueError, "cannot (read|index)"):
+                    resolver.op_set(self.cs, self.song, path, 1)
+        with self.assertRaisesRegex(ValueError, "cannot read"):
+            resolver.op_set(self.cs, self.song, "song.tempo", {"$ref": "song.tempo.real"})
+
+    def test_a_plain_function_or_dict_is_not_walked_into(self):
+        self.song.helper = lambda: None
+        self.song.table = {"a": 1}
+        for path in ("song.helper.__code__", "song.helper.func_globals", "song.table.keys"):
+            with self.subTest(path=path):
+                with self.assertRaises(ValueError):
+                    self.get(path)
+
     def test_normal_paths_still_work(self):
         self.assertEqual(self.get("song.tempo"), 128.0)
+        self.assertEqual(self.get("song.tracks.0.name"), "KICK")
         self.assertEqual(self.get("song.tracks.-1.name"), "HATS")
+        self.assertEqual(self.get("song.grid.0.1"), 2)  # lists of lists stay indexable
+        resolver.op_set(self.cs, self.song, "view.selected_track", {"$ref": "song.tracks.2"})
+        self.assertIs(self.song.view.selected_track, self.song.tracks[2])
 
 
 class SerializationTests(ResolverTestCase):

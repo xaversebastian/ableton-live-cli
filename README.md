@@ -206,7 +206,7 @@ port 19845: the bridge tests use fake sockets, a socket pair and loopback on
 | File | Covers |
 |---|---|
 | `tests/test_framing.py` | length-prefix framing on both sides (big-endian, UTF-8, 8 MB cap, partial packets, break in the middle of a frame) and the response format `{id, ok, result}` / `{id, ok:false, error, trace}` |
-| `tests/test_resolver.py` | dotted LOM paths for `get` / `set` / `call` / `info` against a fake object model: indexes, roots, depth, float fallback, error cases, refusal of `_` segments |
+| `tests/test_resolver.py` | dotted LOM paths for `get` / `set` / `call` / `info` against a fake object model: indexes, roots, depth, float fallback, error cases, refusal of `_` segments and of attributes on plain Python values |
 | `tests/test_dispatch.py` | main-thread hop, timeout when Live hangs, error propagation with trace |
 | `tests/test_bridge.py` | delivery rules (no double send of writing requests, replacement of dead idle connections), reconnect (exactly one request fails, the next reconnects), request IDs, backoff, broken responses, parallel callers, end to end against the real `TCPServer` |
 | `tests/test_registration.py` | importing `server.__main__` registers all tools (at least 79) without connecting; every tool points to an existing remote operation; tool arguments arrive as parameters of the operations |
@@ -236,9 +236,12 @@ The Remote Script listens on `127.0.0.1:19845` only and has no login: every
 process of your user on this machine can control Live (and read and change
 its set). The port is local only, and browsers cannot reach raw TCP, so web
 pages cannot talk to it. Do not forward the port. The generic resolver refuses
-path segments that start with `_` (`__class__`, `__globals__`, ...), so a path
-or `{"$ref": ...}` can only reach Live Object Model attributes, never Python
-internals of Live's process.
+path segments that start with `_` (`__class__`, `__globals__`, ...) and reads
+attributes only from Live's own objects (Boost.Python instances); an index is
+allowed on those and on lists and tuples, and the walk never continues
+through a plain value (`song.name.format`, `song.tempo.real` are refused). A
+path or `{"$ref": ...}` can therefore only reach Live Object Model
+attributes, never Python internals of Live's process.
 
 ## Protocol
 
