@@ -1,0 +1,3337 @@
+{
+ "Auto Filter": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Frequency",
+    "Filter_Frequency"
+   ],
+   [
+    "Resonance",
+    "Filter_Resonance"
+   ],
+   [
+    "Filter Morph",
+    "Filter_Morph"
+   ],
+   [
+    "Filter Type",
+    "Filter_Type"
+   ],
+   [
+    "Filter Slope",
+    "Filter_Slope"
+   ],
+   [
+    "Morph Slope",
+    "Filter_MorphSlope"
+   ],
+   [
+    "Circuit",
+    "Filter_Circuit"
+   ],
+   [
+    "Drive",
+    "Filter_Drive"
+   ],
+   [
+    "Control",
+    "Filter_DjControl"
+   ],
+   [
+    "Pitch",
+    "Filter_VowelPitch"
+   ],
+   [
+    "Formant",
+    "Filter_VowelFormant"
+   ],
+   [
+    "LFO Amount",
+    "Lfo_Amount"
+   ],
+   [
+    "LFO Wave",
+    "Lfo_Waveform"
+   ],
+   [
+    "LFO Mode",
+    "Lfo_TimeMode"
+   ],
+   [
+    "LFO Freq",
+    "Lfo_Frequency"
+   ],
+   [
+    "LFO Time",
+    "Lfo_Time"
+   ],
+   [
+    "LFO Synced",
+    "Lfo_SyncedRate"
+   ],
+   [
+    "LFO 16th",
+    "Lfo_Sixteenth"
+   ],
+   [
+    "LFO Phase",
+    "Lfo_Phase"
+   ],
+   [
+    "LFO Offset",
+    "Lfo_PhaseOffset"
+   ],
+   [
+    "LFO Stereo Mode",
+    "Lfo_StereoMode"
+   ],
+   [
+    "LFO Spin",
+    "Lfo_Spin"
+   ],
+   [
+    "LFO Morph",
+    "Lfo_Morph"
+   ],
+   [
+    "LFO Smooth",
+    "Lfo_Smoothing"
+   ],
+   [
+    "LFO Q Mode",
+    "Lfo_QuantizationMode"
+   ],
+   [
+    "LFO Steps",
+    "Lfo_Steps"
+   ],
+   [
+    "LFO S&H",
+    "Lfo_SahRate"
+   ],
+   [
+    "Env Amount",
+    "Envelope_Amount"
+   ],
+   [
+    "Env Attack",
+    "Envelope_Attack"
+   ],
+   [
+    "Env Hold On",
+    "Envelope_HoldOn"
+   ],
+   [
+    "Env Release",
+    "Envelope_Release"
+   ],
+   [
+    "Env S&H On",
+    "Envelope_SahOn"
+   ],
+   [
+    "Env S&H",
+    "Envelope_SahRate"
+   ],
+   [
+    "Output",
+    "Output"
+   ],
+   [
+    "Soft Clip On",
+    "SoftClipOn"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ],
+   [
+    "S/C EQ On",
+    "SideChainEq_On"
+   ],
+   [
+    "S/C EQ Type",
+    "SideChainEq_Mode"
+   ],
+   [
+    "S/C EQ Freq",
+    "SideChainEq_Freq"
+   ],
+   [
+    "S/C EQ Q",
+    "SideChainEq_Q"
+   ],
+   [
+    "S/C EQ Gain",
+    "SideChainEq_Gain"
+   ],
+   [
+    "S/C On",
+    "SideChain/OnOff"
+   ],
+   [
+    "S/C Gain",
+    "SideChain/RoutedInput/Volume"
+   ],
+   [
+    "S/C Mix",
+    "SideChain/DryWet"
+   ]
+  ],
+  "tag": "AutoFilter2"
+ },
+ "Auto Pan-Tremolo": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Mode",
+    "Mode"
+   ],
+   [
+    "LFO Amount",
+    "Modulation_Amount"
+   ],
+   [
+    "LFO Wave",
+    "Modulation_Waveform"
+   ],
+   [
+    "LFO Invert",
+    "Modulation_Invert"
+   ],
+   [
+    "LFO Mode",
+    "Modulation_TimeMode"
+   ],
+   [
+    "LFO Freq",
+    "Modulation_Frequency"
+   ],
+   [
+    "LFO Time",
+    "Modulation_Time"
+   ],
+   [
+    "LFO Synced",
+    "Modulation_SyncedRate"
+   ],
+   [
+    "LFO 16th",
+    "Modulation_Sixteenth"
+   ],
+   [
+    "LFO Phase",
+    "Modulation_Phase"
+   ],
+   [
+    "LFO Offset",
+    "Modulation_PhaseOffset"
+   ],
+   [
+    "LFO Stereo Mode",
+    "Modulation_StereoMode"
+   ],
+   [
+    "LFO Spin",
+    "Modulation_Spin"
+   ],
+   [
+    "LFO Morph",
+    "PanningWaveformShape"
+   ],
+   [
+    "Tremolo Morph",
+    "TremoloWaveformShape"
+   ],
+   [
+    "LFO Attack",
+    "AttackTime"
+   ],
+   [
+    "Dyn LFO Mod",
+    "DynamicFrequencyModulation"
+   ],
+   [
+    "Harmonic",
+    "HarmonicMode"
+   ],
+   [
+    "Vintage",
+    "VintageMode"
+   ]
+  ],
+  "tag": "AutoPan2"
+ },
+ "Compressor": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Threshold",
+    "Threshold"
+   ],
+   [
+    "Ratio",
+    "Ratio"
+   ],
+   [
+    "Expansion Ratio",
+    "ExpansionRatio"
+   ],
+   [
+    "Attack",
+    "Attack"
+   ],
+   [
+    "Release",
+    "Release"
+   ],
+   [
+    "Auto Release On/Off",
+    "AutoReleaseControlOnOff"
+   ],
+   [
+    "Output",
+    "Gain"
+   ],
+   [
+    "Makeup",
+    "GainCompensation"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ],
+   [
+    "Model",
+    "Model"
+   ],
+   [
+    "Env Mode",
+    "LegacyModel"
+   ],
+   [
+    "Knee",
+    "Knee"
+   ],
+   [
+    "LookAhead",
+    "LookAhead"
+   ],
+   [
+    "S/C Listen",
+    "SideListen"
+   ],
+   [
+    "S/C EQ On",
+    "SideChain/OnOff"
+   ],
+   [
+    "S/C EQ Type",
+    "SideChain/RoutedInput/Volume"
+   ],
+   [
+    "S/C EQ Freq",
+    "SideChain/DryWet"
+   ],
+   [
+    "S/C EQ Q",
+    "SideChainEq_On"
+   ],
+   [
+    "S/C EQ Gain",
+    "SideChainEq_Mode"
+   ],
+   [
+    "S/C On",
+    "SideChainEq_Freq"
+   ],
+   [
+    "S/C Gain",
+    "SideChainEq_Q"
+   ],
+   [
+    "S/C Mix",
+    "SideChainEq_Gain"
+   ]
+  ],
+  "tag": "Compressor2"
+ },
+ "Corpus": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Resonance Type",
+    "ResonanceType"
+   ],
+   [
+    "Resonator Quality",
+    "ResonatorQuality"
+   ],
+   [
+    "Tune",
+    "Frequency"
+   ],
+   [
+    "Transpose",
+    "Transpose"
+   ],
+   [
+    "Fine",
+    "FineTranspose"
+   ],
+   [
+    "Spread",
+    "Detune"
+   ],
+   [
+    "Decay",
+    "Decay"
+   ],
+   [
+    "Material",
+    "FreqDamping"
+   ],
+   [
+    "Radius",
+    "Radius"
+   ],
+   [
+    "Brightness",
+    "AmpFreq"
+   ],
+   [
+    "Inharmonics",
+    "Inharmonics"
+   ],
+   [
+    "Opening",
+    "TubeOpening"
+   ],
+   [
+    "Ratio",
+    "Ratio"
+   ],
+   [
+    "Hit",
+    "ExcitationX"
+   ],
+   [
+    "Listening L",
+    "ListeningXL"
+   ],
+   [
+    "Listening R",
+    "ListeningXR"
+   ],
+   [
+    "LFO On",
+    "LfoOnOff"
+   ],
+   [
+    "LFO Wave",
+    "LfoType"
+   ],
+   [
+    "LFO Sync",
+    "LfoSync"
+   ],
+   [
+    "LFO Freq",
+    "LfoRate"
+   ],
+   [
+    "LFO Synced",
+    "LfoSyncRate"
+   ],
+   [
+    "LFO Stereo Mode",
+    "LfoStereoMode"
+   ],
+   [
+    "LFO Spin",
+    "LfoSpin"
+   ],
+   [
+    "LFO Phase",
+    "LfoPhase"
+   ],
+   [
+    "LFO Offset",
+    "LfoOffset"
+   ],
+   [
+    "LFO Amount",
+    "LfoAmount"
+   ],
+   [
+    "Filter On/Off",
+    "FilterOn"
+   ],
+   [
+    "Mid Freq",
+    "FilterMidFreq"
+   ],
+   [
+    "Width",
+    "FilterBandWidth"
+   ],
+   [
+    "MIDI Frequency",
+    "MidiPitch"
+   ],
+   [
+    "MIDI Mode",
+    "MidiMode"
+   ],
+   [
+    "PB Range",
+    "PitchBendRange"
+   ],
+   [
+    "Note Off",
+    "MidiGate"
+   ],
+   [
+    "Off Decay",
+    "DecayOnNoteOff"
+   ],
+   [
+    "Gain",
+    "Drive"
+   ],
+   [
+    "Width",
+    "StereoWidth"
+   ],
+   [
+    "Bleed",
+    "Bleed"
+   ],
+   [
+    "Dry Wet",
+    "DryWet"
+   ]
+  ],
+  "tag": "Corpus"
+ },
+ "Drift": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "LP Freq",
+    "Filter_Frequency"
+   ],
+   [
+    "LP Res",
+    "Filter_Resonance"
+   ],
+   [
+    "LP Type",
+    "Filter_Type"
+   ],
+   [
+    "HP Freq",
+    "Filter_HiPassFrequency"
+   ],
+   [
+    "Key > LPF",
+    "Filter_Tracking"
+   ],
+   [
+    "LP Mod Amt 1",
+    "Filter_ModAmount1"
+   ],
+   [
+    "LP Mod Amt 2",
+    "Filter_ModAmount2"
+   ],
+   [
+    "Osc 1 Flt On",
+    "Filter_OscillatorThrough1"
+   ],
+   [
+    "Osc 2 Flt On",
+    "Filter_OscillatorThrough2"
+   ],
+   [
+    "Noise Flt On",
+    "Filter_NoiseThrough"
+   ],
+   [
+    "LFO Mode",
+    "Lfo_Mode"
+   ],
+   [
+    "LFO Freq",
+    "Lfo_Rate"
+   ],
+   [
+    "LFO Ratio",
+    "Lfo_Ratio"
+   ],
+   [
+    "LFO Time",
+    "Lfo_Time"
+   ],
+   [
+    "LFO Synced",
+    "Lfo_SyncedRate"
+   ],
+   [
+    "LFO Amount",
+    "Lfo_Amount"
+   ],
+   [
+    "LFO Wave",
+    "Lfo_Shape"
+   ],
+   [
+    "LFO Mod Amt",
+    "Lfo_ModAmount"
+   ],
+   [
+    "LFO Retrig On",
+    "Lfo_Retrigger"
+   ],
+   [
+    "Osc 1 Wave",
+    "Oscillator1_Type"
+   ],
+   [
+    "Osc 1 Shape",
+    "Oscillator1_Shape"
+   ],
+   [
+    "Osc 1 Oct",
+    "Oscillator1_Transpose"
+   ],
+   [
+    "Osc 1 Shape Mod Amt",
+    "Oscillator1_ShapeMod"
+   ],
+   [
+    "Osc 2 Wave",
+    "Oscillator2_Type"
+   ],
+   [
+    "Osc 2 Detune",
+    "Oscillator2_Detune"
+   ],
+   [
+    "Osc 2 Oct",
+    "Oscillator2_Transpose"
+   ],
+   [
+    "Pitch Mod Amt 1",
+    "PitchModulation_Amount1"
+   ],
+   [
+    "Pitch Mod Amt 2",
+    "PitchModulation_Amount2"
+   ],
+   [
+    "Osc 1 Gain",
+    "Mixer_OscillatorGain1"
+   ],
+   [
+    "Osc 2 Gain",
+    "Mixer_OscillatorGain2"
+   ],
+   [
+    "Osc 1 On",
+    "Mixer_OscillatorOn1"
+   ],
+   [
+    "Osc 2 On",
+    "Mixer_OscillatorOn2"
+   ],
+   [
+    "Noise Gain",
+    "Mixer_NoiseLevel"
+   ],
+   [
+    "Noise On",
+    "Mixer_NoiseOn"
+   ],
+   [
+    "Env 1 Attack",
+    "Envelope1_Attack"
+   ],
+   [
+    "Env 1 Decay",
+    "Envelope1_Decay"
+   ],
+   [
+    "Env 1 Release",
+    "Envelope1_Release"
+   ],
+   [
+    "Env 1 Sustain",
+    "Envelope1_Sustain"
+   ],
+   [
+    "Env 2 Attack",
+    "Envelope2_Attack"
+   ],
+   [
+    "Env 2 Decay",
+    "Envelope2_Decay"
+   ],
+   [
+    "Env 2 Release",
+    "Envelope2_Release"
+   ],
+   [
+    "Env 2 Sustain",
+    "Envelope2_Sustain"
+   ],
+   [
+    "Cyc Env Mode",
+    "CyclingEnvelope_Mode"
+   ],
+   [
+    "Cyc Env Rate",
+    "CyclingEnvelope_Rate"
+   ],
+   [
+    "Cyc Env Ratio",
+    "CyclingEnvelope_Ratio"
+   ],
+   [
+    "Cyc Env Time",
+    "CyclingEnvelope_Time"
+   ],
+   [
+    "Cyc Env Synced",
+    "CyclingEnvelope_SyncedRate"
+   ],
+   [
+    "Cyc Env Tilt",
+    "CyclingEnvelope_MidPoint"
+   ],
+   [
+    "Cyc Env Hold",
+    "CyclingEnvelope_Hold"
+   ],
+   [
+    "Mod Matrix Amt 1",
+    "ModulationMatrix_Amount1"
+   ],
+   [
+    "Mod Matrix Amt 2",
+    "ModulationMatrix_Amount2"
+   ],
+   [
+    "Mod Matrix Amt 3",
+    "ModulationMatrix_Amount3"
+   ],
+   [
+    "Vel > Vol",
+    "Global_VolVelMod"
+   ],
+   [
+    "Osc Retrig On",
+    "Global_ResetOscillatorPhase"
+   ],
+   [
+    "Env 2 Cyc On",
+    "Global_Envelope2Mode"
+   ],
+   [
+    "Poly Voice Depth",
+    "Global_PolyVoiceDepth"
+   ],
+   [
+    "Spread",
+    "Global_StereoVoiceDepth"
+   ],
+   [
+    "Strength",
+    "Global_UnisonVoiceDepth"
+   ],
+   [
+    "Thickness",
+    "Global_MonoVoiceDepth"
+   ],
+   [
+    "Drift",
+    "Global_DriftDepth"
+   ],
+   [
+    "Legato On",
+    "Global_Legato"
+   ],
+   [
+    "Note Pitch Bend On",
+    "Global_NotePitchBend"
+   ],
+   [
+    "Glide Time",
+    "Global_Glide"
+   ],
+   [
+    "Volume",
+    "Global_Volume"
+   ],
+   [
+    "Transpose",
+    "Global_Transpose"
+   ]
+  ],
+  "tag": "Drift"
+ },
+ "Drum Buss": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Compressor On",
+    "EnableCompression"
+   ],
+   [
+    "Drive",
+    "DriveAmount"
+   ],
+   [
+    "Drive Type",
+    "DriveType"
+   ],
+   [
+    "Crunch",
+    "CrunchAmount"
+   ],
+   [
+    "Damping Freq",
+    "DampingFrequency"
+   ],
+   [
+    "Transients",
+    "TransientShaping"
+   ],
+   [
+    "Boom Freq",
+    "BoomFrequency"
+   ],
+   [
+    "Boom Amt",
+    "BoomAmount"
+   ],
+   [
+    "Boom Decay",
+    "BoomDecay"
+   ],
+   [
+    "Boom Audition",
+    "BoomAudition"
+   ],
+   [
+    "Trim",
+    "InputTrim"
+   ],
+   [
+    "Output",
+    "OutputGain"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ]
+  ],
+  "tag": "DrumBuss"
+ },
+ "EQ Eight": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Output",
+    "GlobalGain"
+   ],
+   [
+    "Scale",
+    "Scale"
+   ],
+   [
+    "Adaptive Q",
+    "Bands.0/ParameterA/IsOn"
+   ],
+   [
+    "1 Filter On A",
+    "Bands.0/ParameterA/Mode"
+   ],
+   [
+    "1 Filter Type A",
+    "Bands.0/ParameterA/Freq"
+   ],
+   [
+    "1 Frequency A",
+    "Bands.0/ParameterA/Gain"
+   ],
+   [
+    "1 Gain A",
+    "Bands.0/ParameterA/Q"
+   ],
+   [
+    "1 Q A",
+    "Bands.0/ParameterB/IsOn"
+   ],
+   [
+    "1 Filter On B",
+    "Bands.0/ParameterB/Mode"
+   ],
+   [
+    "1 Filter Type B",
+    "Bands.0/ParameterB/Freq"
+   ],
+   [
+    "1 Frequency B",
+    "Bands.0/ParameterB/Gain"
+   ],
+   [
+    "1 Gain B",
+    "Bands.0/ParameterB/Q"
+   ],
+   [
+    "1 Q B",
+    "Bands.1/ParameterA/IsOn"
+   ],
+   [
+    "2 Filter On A",
+    "Bands.1/ParameterA/Mode"
+   ],
+   [
+    "2 Filter Type A",
+    "Bands.1/ParameterA/Freq"
+   ],
+   [
+    "2 Frequency A",
+    "Bands.1/ParameterA/Gain"
+   ],
+   [
+    "2 Gain A",
+    "Bands.1/ParameterA/Q"
+   ],
+   [
+    "2 Q A",
+    "Bands.1/ParameterB/IsOn"
+   ],
+   [
+    "2 Filter On B",
+    "Bands.1/ParameterB/Mode"
+   ],
+   [
+    "2 Filter Type B",
+    "Bands.1/ParameterB/Freq"
+   ],
+   [
+    "2 Frequency B",
+    "Bands.1/ParameterB/Gain"
+   ],
+   [
+    "2 Gain B",
+    "Bands.1/ParameterB/Q"
+   ],
+   [
+    "2 Q B",
+    "Bands.2/ParameterA/IsOn"
+   ],
+   [
+    "3 Filter On A",
+    "Bands.2/ParameterA/Mode"
+   ],
+   [
+    "3 Filter Type A",
+    "Bands.2/ParameterA/Freq"
+   ],
+   [
+    "3 Frequency A",
+    "Bands.2/ParameterA/Gain"
+   ],
+   [
+    "3 Gain A",
+    "Bands.2/ParameterA/Q"
+   ],
+   [
+    "3 Q A",
+    "Bands.2/ParameterB/IsOn"
+   ],
+   [
+    "3 Filter On B",
+    "Bands.2/ParameterB/Mode"
+   ],
+   [
+    "3 Filter Type B",
+    "Bands.2/ParameterB/Freq"
+   ],
+   [
+    "3 Frequency B",
+    "Bands.2/ParameterB/Gain"
+   ],
+   [
+    "3 Gain B",
+    "Bands.2/ParameterB/Q"
+   ],
+   [
+    "3 Q B",
+    "Bands.3/ParameterA/IsOn"
+   ],
+   [
+    "4 Filter On A",
+    "Bands.3/ParameterA/Mode"
+   ],
+   [
+    "4 Filter Type A",
+    "Bands.3/ParameterA/Freq"
+   ],
+   [
+    "4 Frequency A",
+    "Bands.3/ParameterA/Gain"
+   ],
+   [
+    "4 Gain A",
+    "Bands.3/ParameterA/Q"
+   ],
+   [
+    "4 Q A",
+    "Bands.3/ParameterB/IsOn"
+   ],
+   [
+    "4 Filter On B",
+    "Bands.3/ParameterB/Mode"
+   ],
+   [
+    "4 Filter Type B",
+    "Bands.3/ParameterB/Freq"
+   ],
+   [
+    "4 Frequency B",
+    "Bands.3/ParameterB/Gain"
+   ],
+   [
+    "4 Gain B",
+    "Bands.3/ParameterB/Q"
+   ],
+   [
+    "4 Q B",
+    "Bands.4/ParameterA/IsOn"
+   ],
+   [
+    "5 Filter On A",
+    "Bands.4/ParameterA/Mode"
+   ],
+   [
+    "5 Filter Type A",
+    "Bands.4/ParameterA/Freq"
+   ],
+   [
+    "5 Frequency A",
+    "Bands.4/ParameterA/Gain"
+   ],
+   [
+    "5 Gain A",
+    "Bands.4/ParameterA/Q"
+   ],
+   [
+    "5 Q A",
+    "Bands.4/ParameterB/IsOn"
+   ],
+   [
+    "5 Filter On B",
+    "Bands.4/ParameterB/Mode"
+   ],
+   [
+    "5 Filter Type B",
+    "Bands.4/ParameterB/Freq"
+   ],
+   [
+    "5 Frequency B",
+    "Bands.4/ParameterB/Gain"
+   ],
+   [
+    "5 Gain B",
+    "Bands.4/ParameterB/Q"
+   ],
+   [
+    "5 Q B",
+    "Bands.5/ParameterA/IsOn"
+   ],
+   [
+    "6 Filter On A",
+    "Bands.5/ParameterA/Mode"
+   ],
+   [
+    "6 Filter Type A",
+    "Bands.5/ParameterA/Freq"
+   ],
+   [
+    "6 Frequency A",
+    "Bands.5/ParameterA/Gain"
+   ],
+   [
+    "6 Gain A",
+    "Bands.5/ParameterA/Q"
+   ],
+   [
+    "6 Q A",
+    "Bands.5/ParameterB/IsOn"
+   ],
+   [
+    "6 Filter On B",
+    "Bands.5/ParameterB/Mode"
+   ],
+   [
+    "6 Filter Type B",
+    "Bands.5/ParameterB/Freq"
+   ],
+   [
+    "6 Frequency B",
+    "Bands.5/ParameterB/Gain"
+   ],
+   [
+    "6 Gain B",
+    "Bands.5/ParameterB/Q"
+   ],
+   [
+    "6 Q B",
+    "Bands.6/ParameterA/IsOn"
+   ],
+   [
+    "7 Filter On A",
+    "Bands.6/ParameterA/Mode"
+   ],
+   [
+    "7 Filter Type A",
+    "Bands.6/ParameterA/Freq"
+   ],
+   [
+    "7 Frequency A",
+    "Bands.6/ParameterA/Gain"
+   ],
+   [
+    "7 Gain A",
+    "Bands.6/ParameterA/Q"
+   ],
+   [
+    "7 Q A",
+    "Bands.6/ParameterB/IsOn"
+   ],
+   [
+    "7 Filter On B",
+    "Bands.6/ParameterB/Mode"
+   ],
+   [
+    "7 Filter Type B",
+    "Bands.6/ParameterB/Freq"
+   ],
+   [
+    "7 Frequency B",
+    "Bands.6/ParameterB/Gain"
+   ],
+   [
+    "7 Gain B",
+    "Bands.6/ParameterB/Q"
+   ],
+   [
+    "7 Q B",
+    "Bands.7/ParameterA/IsOn"
+   ],
+   [
+    "8 Filter On A",
+    "Bands.7/ParameterA/Mode"
+   ],
+   [
+    "8 Filter Type A",
+    "Bands.7/ParameterA/Freq"
+   ],
+   [
+    "8 Frequency A",
+    "Bands.7/ParameterA/Gain"
+   ],
+   [
+    "8 Gain A",
+    "Bands.7/ParameterA/Q"
+   ],
+   [
+    "8 Q A",
+    "Bands.7/ParameterB/IsOn"
+   ],
+   [
+    "8 Filter On B",
+    "Bands.7/ParameterB/Mode"
+   ],
+   [
+    "8 Filter Type B",
+    "Bands.7/ParameterB/Freq"
+   ],
+   [
+    "8 Frequency B",
+    "Bands.7/ParameterB/Gain"
+   ],
+   [
+    "8 Gain B",
+    "Bands.7/ParameterB/Q"
+   ],
+   [
+    "8 Q B",
+    "AdaptiveQ"
+   ]
+  ],
+  "tag": "Eq8"
+ },
+ "Echo": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "L Sync",
+    "Delay_SyncL"
+   ],
+   [
+    "L Time",
+    "Delay_TimeL"
+   ],
+   [
+    "L Synced",
+    "Delay_SyncedDivisionL"
+   ],
+   [
+    "L 16th",
+    "Delay_SyncedSixteenthL"
+   ],
+   [
+    "L Sync Mode",
+    "Delay_SyncModeL"
+   ],
+   [
+    "L Offset",
+    "Delay_OffsetL"
+   ],
+   [
+    "R Time",
+    "Delay_TimeR"
+   ],
+   [
+    "R Sync",
+    "Delay_SyncR"
+   ],
+   [
+    "R Synced",
+    "Delay_SyncedDivisionR"
+   ],
+   [
+    "R 16th",
+    "Delay_SyncedSixteenthR"
+   ],
+   [
+    "R Sync Mode",
+    "Delay_SyncModeR"
+   ],
+   [
+    "R Offset",
+    "Delay_OffsetR"
+   ],
+   [
+    "Link",
+    "Delay_TimeLink"
+   ],
+   [
+    "Repitch",
+    "Delay_Repitch"
+   ],
+   [
+    "Repitch Smoothing Time",
+    "Delay_RepitchSmoothingTime"
+   ],
+   [
+    "Feedback",
+    "Feedback"
+   ],
+   [
+    "FB Invert",
+    "FeedbackInvert"
+   ],
+   [
+    "Channel Mode",
+    "ChannelMode"
+   ],
+   [
+    "Input Gain",
+    "InputGain"
+   ],
+   [
+    "Output",
+    "OutputGain"
+   ],
+   [
+    "Clip Dry",
+    "Clipper_Dry"
+   ],
+   [
+    "Gate On",
+    "Gate_On"
+   ],
+   [
+    "Gate Thr",
+    "Gate_Threshold"
+   ],
+   [
+    "Gate Release",
+    "Gate_Release"
+   ],
+   [
+    "Duck On",
+    "Ducking_On"
+   ],
+   [
+    "Duck Thr",
+    "Ducking_Threshold"
+   ],
+   [
+    "Duck Release",
+    "Ducking_Release"
+   ],
+   [
+    "Filter On",
+    "Filter_On"
+   ],
+   [
+    "HP Freq",
+    "Filter_HighPassFrequency"
+   ],
+   [
+    "HP Res",
+    "Filter_HighPassResonance"
+   ],
+   [
+    "LP Freq",
+    "Filter_LowPassFrequency"
+   ],
+   [
+    "LP Res",
+    "Filter_LowPassResonance"
+   ],
+   [
+    "LFO Wave",
+    "Modulation_Waveform"
+   ],
+   [
+    "LFO Freq",
+    "Modulation_Frequency"
+   ],
+   [
+    "LFO Sync",
+    "Modulation_Sync"
+   ],
+   [
+    "LFO Synced",
+    "Modulation_SyncedRate"
+   ],
+   [
+    "LFO Phase",
+    "Modulation_PhaseOffset"
+   ],
+   [
+    "Env Mix",
+    "Modulation_EnvelopeMix"
+   ],
+   [
+    "Dly < Mod",
+    "Modulation_AmountDelay"
+   ],
+   [
+    "Flt < Mod",
+    "Modulation_AmountFilter"
+   ],
+   [
+    "LFO Mod x4",
+    "Modulation_AmountDelayTimesFour"
+   ],
+   [
+    "Reverb Level",
+    "Reverb_Level"
+   ],
+   [
+    "Reverb Decay",
+    "Reverb_Decay"
+   ],
+   [
+    "Reverb Loc",
+    "Reverb_Location"
+   ],
+   [
+    "Noise On",
+    "Noise_On"
+   ],
+   [
+    "Noise Amt",
+    "Noise_Amount"
+   ],
+   [
+    "Noise Mrph",
+    "Noise_Type"
+   ],
+   [
+    "Wobble On",
+    "Wobble_On"
+   ],
+   [
+    "Wobble Amt",
+    "Wobble_Amount"
+   ],
+   [
+    "Wobble Mrph",
+    "Wobble_Type"
+   ],
+   [
+    "Stereo Width",
+    "StereoWidth"
+   ],
+   [
+    "Dry Wet",
+    "DryWet"
+   ]
+  ],
+  "tag": "Echo"
+ },
+ "Hybrid Reverb": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Predelay Sync",
+    "PreDelay_Sync"
+   ],
+   [
+    "Predelay",
+    "PreDelay_Time"
+   ],
+   [
+    "Predelay 16th",
+    "PreDelay_Sixteenth"
+   ],
+   [
+    "Predelay FB",
+    "PreDelay_FeedbackTime"
+   ],
+   [
+    "Predel. FB 16th",
+    "PreDelay_FeedbackSixteenth"
+   ],
+   [
+    "Algo Type",
+    "Algorithm_Type"
+   ],
+   [
+    "Algo Delay",
+    "Algorithm_Delay"
+   ],
+   [
+    "Freeze",
+    "Algorithm_Freeze"
+   ],
+   [
+    "Freeze In",
+    "Algorithm_FreezeIn"
+   ],
+   [
+    "Decay",
+    "Algorithm_Decay"
+   ],
+   [
+    "Size",
+    "Algorithm_Size"
+   ],
+   [
+    "Damping",
+    "Algorithm_Damping"
+   ],
+   [
+    "Diffusion",
+    "Algorithm_Diffusion"
+   ],
+   [
+    "Modulation",
+    "Algorithm_Modulation"
+   ],
+   [
+    "DH Shape",
+    "Algorithm_Shape"
+   ],
+   [
+    "DH BassMult",
+    "Algorithm_BassMultiplier"
+   ],
+   [
+    "DH Bass X",
+    "Algorithm_BassCrossover"
+   ],
+   [
+    "Sh Shimmer",
+    "Algorithm_Shimmer"
+   ],
+   [
+    "Sh Pitch Shift",
+    "Algorithm_PitchShift"
+   ],
+   [
+    "Ti Tide",
+    "Algorithm_TidesAmount"
+   ],
+   [
+    "Ti Rate",
+    "Algorithm_TidesRate"
+   ],
+   [
+    "Ti Waveform",
+    "Algorithm_TidesWaveform"
+   ],
+   [
+    "Ti Phase",
+    "Algorithm_TidesPhaseOffset"
+   ],
+   [
+    "Qz Low Damp",
+    "Algorithm_Quartz_LowDamping"
+   ],
+   [
+    "Qz Distance",
+    "Algorithm_Quartz_Distance"
+   ],
+   [
+    "Pr High Mult",
+    "Algorithm_Prism_HighMultiplier"
+   ],
+   [
+    "Pr Low Mult",
+    "Algorithm_Prism_LowMultiplier"
+   ],
+   [
+    "Pr X Over",
+    "Algorithm_Prism_CrossoverFrequency"
+   ],
+   [
+    "Pr Sixth",
+    "Algorithm_Prism_Sixth"
+   ],
+   [
+    "Pr Seventh",
+    "Algorithm_Prism_Seventh"
+   ],
+   [
+    "EQ On",
+    "Eq_On"
+   ],
+   [
+    "EQ Pre Algo",
+    "Eq_PreAlgo"
+   ],
+   [
+    "EQ Lo Type",
+    "Eq_LowBandType"
+   ],
+   [
+    "EQ Lo Freq",
+    "Eq_LowBandFrequency"
+   ],
+   [
+    "EQ Lo Gain",
+    "Eq_LowBandGain"
+   ],
+   [
+    "EQ Lo Slope",
+    "Eq_LowBandSlope"
+   ],
+   [
+    "EQ Peak 1 Freq",
+    "Eq_Peak1Frequency"
+   ],
+   [
+    "EQ Peak 1 Gain",
+    "Eq_Peak1Gain"
+   ],
+   [
+    "EQ Peak 1 Q",
+    "Eq_Peak1Q"
+   ],
+   [
+    "EQ Peak 2 Freq",
+    "Eq_Peak2Frequency"
+   ],
+   [
+    "EQ Peak 2 Gain",
+    "Eq_Peak2Gain"
+   ],
+   [
+    "EQ Peak 2 Q",
+    "Eq_Peak2Q"
+   ],
+   [
+    "EQ Hi Type",
+    "Eq_HighBandType"
+   ],
+   [
+    "EQ Hi Freq",
+    "Eq_HighBandFrequency"
+   ],
+   [
+    "EQ Hi Gain",
+    "Eq_HighBandGain"
+   ],
+   [
+    "EQ Hi Slope",
+    "Eq_HighBandSlope"
+   ],
+   [
+    "Send Gain",
+    "Send"
+   ],
+   [
+    "Routing",
+    "Routing"
+   ],
+   [
+    "Blend",
+    "ConvoAlgoBlend"
+   ],
+   [
+    "Vintage",
+    "Vintage"
+   ],
+   [
+    "Width",
+    "StereoWidth"
+   ],
+   [
+    "Bass Mono",
+    "BassMono"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ]
+  ],
+  "tag": "Hybrid"
+ },
+ "Operator": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Algorithm",
+    "Operator.0/Envelope/AttackTime"
+   ],
+   [
+    "Transpose",
+    "Operator.0/Envelope/AttackLevel"
+   ],
+   [
+    "PB Range",
+    "Operator.0/Envelope/AttackSlope"
+   ],
+   [
+    "Volume",
+    "Operator.0/Envelope/DecayTime"
+   ],
+   [
+    "Panorama",
+    "Operator.0/Envelope/DecayLevel"
+   ],
+   [
+    "Pan < Key",
+    "Operator.0/Envelope/DecaySlope"
+   ],
+   [
+    "Pan < Rnd",
+    "Operator.0/Envelope/SustainLevel"
+   ],
+   [
+    "Tone",
+    "Operator.0/Envelope/ReleaseTime"
+   ],
+   [
+    "Spread",
+    "Operator.0/Envelope/ReleaseLevel"
+   ],
+   [
+    "Glide On",
+    "Operator.0/Envelope/ReleaseSlope"
+   ],
+   [
+    "Glide Time",
+    "Operator.0/Envelope/LoopTime"
+   ],
+   [
+    "Osc-A On",
+    "Operator.0/Envelope/RepeatTime"
+   ],
+   [
+    "A Coarse",
+    "Operator.0/Tune/Coarse"
+   ],
+   [
+    "A Fine",
+    "Operator.0/Tune/Fine"
+   ],
+   [
+    "A Freq<Vel",
+    "Operator.0/Tune/VelCoarseScale"
+   ],
+   [
+    "A Quantize",
+    "Operator.0/Tune/VelCoarseScaleQuantized"
+   ],
+   [
+    "A Fix On ",
+    "Operator.0/Tune/FixedFrequencyOn"
+   ],
+   [
+    "A Fix Freq",
+    "Operator.0/Tune/FixedFrequency"
+   ],
+   [
+    "A Fix Freq Mul",
+    "Operator.0/Tune/FixedFrequencyMulti"
+   ],
+   [
+    "Osc-A Level",
+    "Operator.0/Volume"
+   ],
+   [
+    "Osc-A Retrig",
+    "Operator.0/Retrigger"
+   ],
+   [
+    "Osc-A Phase",
+    "Operator.0/Phase"
+   ],
+   [
+    "Osc-A Lev < Vel",
+    "Operator.0/VelScale"
+   ],
+   [
+    "Osc-A Lev < Key",
+    "Operator.0/KeyScale"
+   ],
+   [
+    "Osc-A Wave",
+    "Operator.0/WaveForm"
+   ],
+   [
+    "Osc-A Feedb",
+    "Operator.0/Feedback"
+   ],
+   [
+    "Osc-A < Pe",
+    "Operator.1/Envelope/AttackTime"
+   ],
+   [
+    "Osc-A < LFO",
+    "Operator.1/Envelope/AttackLevel"
+   ],
+   [
+    "Ae Attack",
+    "Operator.1/Envelope/AttackSlope"
+   ],
+   [
+    "Ae Init",
+    "Operator.1/Envelope/DecayTime"
+   ],
+   [
+    "Ae Decay",
+    "Operator.1/Envelope/DecayLevel"
+   ],
+   [
+    "Ae Peak",
+    "Operator.1/Envelope/DecaySlope"
+   ],
+   [
+    "Ae Sustain",
+    "Operator.1/Envelope/SustainLevel"
+   ],
+   [
+    "Ae Release",
+    "Operator.1/Envelope/ReleaseTime"
+   ],
+   [
+    "Ae Mode",
+    "Operator.1/Envelope/ReleaseLevel"
+   ],
+   [
+    "Ae Loop",
+    "Operator.1/Envelope/LoopMode"
+   ],
+   [
+    "Ae Retrig",
+    "Operator.1/Envelope/LoopTime"
+   ],
+   [
+    "Ae R < Vel",
+    "Operator.1/Envelope/RepeatTime"
+   ],
+   [
+    "Osc-B On",
+    "Operator.1/Envelope/TimeVelScale"
+   ],
+   [
+    "B Coarse",
+    "Operator.1/Tune/Coarse"
+   ],
+   [
+    "B Fine",
+    "Operator.1/Tune/Fine"
+   ],
+   [
+    "B Freq<Vel",
+    "Operator.1/Tune/VelCoarseScale"
+   ],
+   [
+    "B Quantize",
+    "Operator.1/Tune/VelCoarseScaleQuantized"
+   ],
+   [
+    "B Fix On ",
+    "Operator.1/Tune/FixedFrequencyOn"
+   ],
+   [
+    "B Fix Freq",
+    "Operator.1/Tune/FixedFrequency"
+   ],
+   [
+    "B Fix Freq Mul",
+    "Operator.1/Tune/FixedFrequencyMulti"
+   ],
+   [
+    "Osc-B Level",
+    "Operator.1/Volume"
+   ],
+   [
+    "Osc-B Retrig",
+    "Operator.1/Retrigger"
+   ],
+   [
+    "Osc-B Phase",
+    "Operator.1/Phase"
+   ],
+   [
+    "Osc-B Lev < Vel",
+    "Operator.1/VelScale"
+   ],
+   [
+    "Osc-B Lev < Key",
+    "Operator.1/KeyScale"
+   ],
+   [
+    "Osc-B Wave",
+    "Operator.1/WaveForm"
+   ],
+   [
+    "Osc-B Feedb",
+    "Operator.1/Feedback"
+   ],
+   [
+    "Osc-B < Pe",
+    "Operator.2/Envelope/AttackTime"
+   ],
+   [
+    "Osc-B < LFO",
+    "Operator.2/Envelope/AttackLevel"
+   ],
+   [
+    "Be Attack",
+    "Operator.2/Envelope/AttackSlope"
+   ],
+   [
+    "Be Init",
+    "Operator.2/Envelope/DecayTime"
+   ],
+   [
+    "Be Decay",
+    "Operator.2/Envelope/DecayLevel"
+   ],
+   [
+    "Be Peak",
+    "Operator.2/Envelope/DecaySlope"
+   ],
+   [
+    "Be Sustain",
+    "Operator.2/Envelope/SustainLevel"
+   ],
+   [
+    "Be Release",
+    "Operator.2/Envelope/ReleaseTime"
+   ],
+   [
+    "Be Mode",
+    "Operator.2/Envelope/ReleaseLevel"
+   ],
+   [
+    "Be Loop",
+    "Operator.2/Envelope/LoopMode"
+   ],
+   [
+    "Be Retrig",
+    "Operator.2/Envelope/LoopTime"
+   ],
+   [
+    "Be R < Vel",
+    "Operator.2/Envelope/RepeatTime"
+   ],
+   [
+    "Osc-C On",
+    "Operator.2/Envelope/TimeVelScale"
+   ],
+   [
+    "C Coarse",
+    "Operator.2/Tune/Coarse"
+   ],
+   [
+    "C Fine",
+    "Operator.2/Tune/Fine"
+   ],
+   [
+    "C Freq<Vel",
+    "Operator.2/Tune/VelCoarseScale"
+   ],
+   [
+    "C Quantize",
+    "Operator.2/Tune/VelCoarseScaleQuantized"
+   ],
+   [
+    "C Fix On ",
+    "Operator.2/Tune/FixedFrequencyOn"
+   ],
+   [
+    "C Fix Freq",
+    "Operator.2/Tune/FixedFrequency"
+   ],
+   [
+    "C Fix Freq Mul",
+    "Operator.2/Tune/FixedFrequencyMulti"
+   ],
+   [
+    "Osc-C Level",
+    "Operator.2/Volume"
+   ],
+   [
+    "Osc-C Retrig",
+    "Operator.2/Retrigger"
+   ],
+   [
+    "Osc-C Phase",
+    "Operator.2/Phase"
+   ],
+   [
+    "Osc-C Lev < Vel",
+    "Operator.2/VelScale"
+   ],
+   [
+    "Osc-C Lev < Key",
+    "Operator.2/KeyScale"
+   ],
+   [
+    "Osc-C Wave",
+    "Operator.2/WaveForm"
+   ],
+   [
+    "Osc-C Feedb",
+    "Operator.2/Feedback"
+   ],
+   [
+    "Osc-C < Pe",
+    "Operator.3/Envelope/AttackTime"
+   ],
+   [
+    "Osc-C < LFO",
+    "Operator.3/Envelope/AttackLevel"
+   ],
+   [
+    "Ce Attack",
+    "Operator.3/Envelope/AttackSlope"
+   ],
+   [
+    "Ce Init",
+    "Operator.3/Envelope/DecayTime"
+   ],
+   [
+    "Ce Decay",
+    "Operator.3/Envelope/DecayLevel"
+   ],
+   [
+    "Ce Peak",
+    "Operator.3/Envelope/DecaySlope"
+   ],
+   [
+    "Ce Sustain",
+    "Operator.3/Envelope/SustainLevel"
+   ],
+   [
+    "Ce Release",
+    "Operator.3/Envelope/ReleaseTime"
+   ],
+   [
+    "Ce Mode",
+    "Operator.3/Envelope/ReleaseLevel"
+   ],
+   [
+    "Ce Loop",
+    "Operator.3/Envelope/LoopMode"
+   ],
+   [
+    "Ce Retrig",
+    "Operator.3/Envelope/LoopTime"
+   ],
+   [
+    "Ce R < Vel",
+    "Operator.3/Envelope/RepeatTime"
+   ],
+   [
+    "Osc-D On",
+    "Operator.3/Envelope/TimeVelScale"
+   ],
+   [
+    "D Coarse",
+    "Operator.3/Tune/Coarse"
+   ],
+   [
+    "D Fine",
+    "Operator.3/Tune/Fine"
+   ],
+   [
+    "D Freq<Vel",
+    "Operator.3/Tune/VelCoarseScale"
+   ],
+   [
+    "D Quantize",
+    "Operator.3/Tune/VelCoarseScaleQuantized"
+   ],
+   [
+    "D Fix On ",
+    "Operator.3/Tune/FixedFrequencyOn"
+   ],
+   [
+    "D Fix Freq",
+    "Operator.3/Tune/FixedFrequency"
+   ],
+   [
+    "D Fix Freq Mul",
+    "Operator.3/Tune/FixedFrequencyMulti"
+   ],
+   [
+    "Osc-D Level",
+    "Operator.3/Volume"
+   ],
+   [
+    "Osc-D Retrig",
+    "Operator.3/Retrigger"
+   ],
+   [
+    "Osc-D Phase",
+    "Operator.3/Phase"
+   ],
+   [
+    "Osc-D Lev < Vel",
+    "Operator.3/VelScale"
+   ],
+   [
+    "Osc-D Lev < Key",
+    "Operator.3/KeyScale"
+   ],
+   [
+    "Osc-D Wave",
+    "Operator.3/WaveForm"
+   ],
+   [
+    "Osc-D Feedb",
+    "Operator.3/Feedback"
+   ],
+   [
+    "Osc-D < Pe",
+    "Globals/Algorithm"
+   ],
+   [
+    "Osc-D < LFO",
+    "Globals/Transpose"
+   ],
+   [
+    "De Attack",
+    "Globals/PitchBendRange"
+   ],
+   [
+    "De Init",
+    "Globals/Volume"
+   ],
+   [
+    "De Decay",
+    "Globals/Panorama"
+   ],
+   [
+    "De Peak",
+    "Globals/PanoramaKeyScale"
+   ],
+   [
+    "De Sustain",
+    "Globals/PanoramaRndScale"
+   ],
+   [
+    "De Release",
+    "Globals/Tone"
+   ],
+   [
+    "De Mode",
+    "Globals/SpreadAmount"
+   ],
+   [
+    "De Loop",
+    "Globals/PortamentoOn"
+   ],
+   [
+    "De Retrig",
+    "Globals/PortamentoTime"
+   ],
+   [
+    "De R < Vel",
+    "Lfo/LfoRange"
+   ],
+   [
+    "Time",
+    "Lfo/LfoRate"
+   ],
+   [
+    "Time < Key",
+    "Lfo/LfoRateSynced"
+   ],
+   [
+    "Pe On",
+    "Lfo/LfoRateKeyScale"
+   ],
+   [
+    "Pe Attack",
+    "Lfo/LfoRetrigger"
+   ],
+   [
+    "Pe Init",
+    "Lfo/LfoAmount"
+   ],
+   [
+    "Pe A Slope",
+    "Lfo/LfoAmountA"
+   ],
+   [
+    "Pe Decay",
+    "Lfo/LfoAmountVelScale"
+   ],
+   [
+    "Pe Peak",
+    "Lfo/LfoEnv/AttackTime"
+   ],
+   [
+    "Pe D Slope",
+    "Lfo/LfoEnv/AttackLevel"
+   ],
+   [
+    "Pe Sustain",
+    "Lfo/LfoEnv/AttackSlope"
+   ],
+   [
+    "Pe Release",
+    "Lfo/LfoEnv/DecayTime"
+   ],
+   [
+    "Pe End",
+    "Lfo/LfoEnv/DecayLevel"
+   ],
+   [
+    "Pe R Slope",
+    "Lfo/LfoEnv/DecaySlope"
+   ],
+   [
+    "Pe Mode",
+    "Lfo/LfoEnv/SustainLevel"
+   ],
+   [
+    "Pe Loop",
+    "Lfo/LfoEnv/ReleaseTime"
+   ],
+   [
+    "Pe Retrig",
+    "Lfo/LfoEnv/ReleaseLevel"
+   ],
+   [
+    "Pe R < Vel",
+    "Lfo/LfoEnv/ReleaseSlope"
+   ],
+   [
+    "Pe Amount",
+    "Lfo/LfoEnv/LoopMode"
+   ],
+   [
+    "Pe Amt A",
+    "Lfo/LfoEnv/LoopTime"
+   ],
+   [
+    "Pe Dst B",
+    "Lfo/LfoEnv/RepeatTime"
+   ],
+   [
+    "Pe Amt B",
+    "Lfo/LfoEnv/TimeVelScale"
+   ],
+   [
+    "LFO On",
+    "Lfo/LfoPitchEnvOn"
+   ],
+   [
+    "LFO Type",
+    "Lfo/ModDst/Amount"
+   ],
+   [
+    "LFO Range",
+    "Lfo/ModDst/Connection"
+   ],
+   [
+    "LFO Rate",
+    "PitchEnv/PitchEnvOn"
+   ],
+   [
+    "LFO Sync",
+    "PitchEnv/PitchEnv/AttackTime"
+   ],
+   [
+    "LFO R < K",
+    "PitchEnv/PitchEnv/AttackLevel"
+   ],
+   [
+    "LFO Retrigger",
+    "PitchEnv/PitchEnv/AttackSlope"
+   ],
+   [
+    "LFO Amt",
+    "PitchEnv/PitchEnv/DecayTime"
+   ],
+   [
+    "LFO Amt A",
+    "PitchEnv/PitchEnv/DecayLevel"
+   ],
+   [
+    "LFO Dst B",
+    "PitchEnv/PitchEnv/DecaySlope"
+   ],
+   [
+    "LFO Amt B",
+    "PitchEnv/PitchEnv/SustainLevel"
+   ],
+   [
+    "LFO < Vel",
+    "PitchEnv/PitchEnv/ReleaseTime"
+   ],
+   [
+    "LFO < Pe",
+    "PitchEnv/PitchEnv/ReleaseLevel"
+   ],
+   [
+    "Le Attack",
+    "PitchEnv/PitchEnv/ReleaseSlope"
+   ],
+   [
+    "Le Init",
+    "PitchEnv/PitchEnv/LoopMode"
+   ],
+   [
+    "Le Decay",
+    "PitchEnv/PitchEnv/LoopTime"
+   ],
+   [
+    "Le Peak",
+    "PitchEnv/PitchEnv/RepeatTime"
+   ],
+   [
+    "Le Sustain",
+    "PitchEnv/PitchEnv/TimeVelScale"
+   ],
+   [
+    "Le Release",
+    "PitchEnv/PitchEnv/EnvelopeAmount"
+   ],
+   [
+    "Le End",
+    "PitchEnv/PitchEnvAmountA"
+   ],
+   [
+    "Le Mode",
+    "PitchEnv/ModDst/Amount"
+   ],
+   [
+    "Le Loop",
+    "PitchEnv/ModDst/Connection"
+   ],
+   [
+    "Le Retrig",
+    "EnvScale/EnvTime"
+   ],
+   [
+    "Le R < Vel",
+    "EnvScale/EnvTimeKeyScale"
+   ],
+   [
+    "Filter On",
+    "Filter/OnOff"
+   ],
+   [
+    "Filter Type",
+    "Filter/LegacyType"
+   ],
+   [
+    "Filter Circuit - LP/HP",
+    "Filter/CircuitLpHp"
+   ],
+   [
+    "Filter Circuit - BP/NO/Morph",
+    "Filter/CircuitBpNoMo"
+   ],
+   [
+    "Filter Slope",
+    "Filter/Slope"
+   ],
+   [
+    "Filter Freq",
+    "Filter/Frequency"
+   ],
+   [
+    "Filter Res",
+    "Filter/LegacyQ"
+   ],
+   [
+    "Filter Morph",
+    "Filter/Resonance"
+   ],
+   [
+    "Filter Drive",
+    "Filter/Morph"
+   ],
+   [
+    "Filt < Vel",
+    "Filter/Drive"
+   ],
+   [
+    "Filt < Key",
+    "Filter/FrequencyVelScale"
+   ],
+   [
+    "Fe Amount",
+    "Filter/FrequencyKeyScale"
+   ],
+   [
+    "Filt < LFO",
+    "Filter/EnvelopeAmount"
+   ],
+   [
+    "Fe Attack",
+    "Filter/Envelope/AttackTime"
+   ],
+   [
+    "Fe Init",
+    "Filter/Envelope/AttackLevel"
+   ],
+   [
+    "Fe A Slope",
+    "Filter/Envelope/AttackSlope"
+   ],
+   [
+    "Fe Decay",
+    "Filter/Envelope/DecayTime"
+   ],
+   [
+    "Fe Peak",
+    "Filter/Envelope/DecayLevel"
+   ],
+   [
+    "Fe D Slope",
+    "Filter/Envelope/DecaySlope"
+   ],
+   [
+    "Fe Sustain",
+    "Filter/Envelope/SustainLevel"
+   ],
+   [
+    "Fe Release",
+    "Filter/Envelope/ReleaseTime"
+   ],
+   [
+    "Fe End",
+    "Filter/Envelope/ReleaseLevel"
+   ],
+   [
+    "Fe R Slope",
+    "Filter/Envelope/ReleaseSlope"
+   ],
+   [
+    "Fe Mode",
+    "Filter/Envelope/LoopMode"
+   ],
+   [
+    "Fe Loop",
+    "Filter/Envelope/LoopTime"
+   ],
+   [
+    "Fe Retrig",
+    "Filter/Envelope/RepeatTime"
+   ],
+   [
+    "Fe R < Vel",
+    "Filter/Envelope/TimeVelScale"
+   ],
+   [
+    "Shaper Type",
+    "Shaper/Type"
+   ],
+   [
+    "Shaper Mix",
+    "Shaper/DryWet"
+   ],
+   [
+    "Shaper Drive",
+    "Shaper/Drive"
+   ]
+  ],
+  "tag": "Operator"
+ },
+ "Resonators": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Filter On",
+    "InFilterOn"
+   ],
+   [
+    "Frequency",
+    "InFilterFreq"
+   ],
+   [
+    "Filter Type",
+    "InFilterMode"
+   ],
+   [
+    "Mode",
+    "ResMode"
+   ],
+   [
+    "Decay",
+    "ResDecay"
+   ],
+   [
+    "Const",
+    "ResConst"
+   ],
+   [
+    "Color",
+    "ResColor"
+   ],
+   [
+    "Width",
+    "Width"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ],
+   [
+    "Output",
+    "GlobalGain"
+   ],
+   [
+    "Use Current Scale",
+    "UseCurrentScale"
+   ],
+   [
+    "I On",
+    "ResOn1"
+   ],
+   [
+    "I Note",
+    "ResNote"
+   ],
+   [
+    "I Note Scale Degrees",
+    "ResNoteScaleDegrees"
+   ],
+   [
+    "I Tune",
+    "ResTune1"
+   ],
+   [
+    "I Gain",
+    "ResGain1"
+   ],
+   [
+    "II On",
+    "ResOn2"
+   ],
+   [
+    "II Pitch",
+    "ResPitch2"
+   ],
+   [
+    "II Pitch Scale Degrees",
+    "ResPitchScaleDegrees2"
+   ],
+   [
+    "II Tune",
+    "ResTune2"
+   ],
+   [
+    "II Gain",
+    "ResGain2"
+   ],
+   [
+    "III On",
+    "ResOn3"
+   ],
+   [
+    "III Pitch",
+    "ResPitch3"
+   ],
+   [
+    "III Pitch Scale Degrees",
+    "ResPitchScaleDegrees3"
+   ],
+   [
+    "III Tune",
+    "ResTune3"
+   ],
+   [
+    "III Gain",
+    "ResGain3"
+   ],
+   [
+    "IV On",
+    "ResOn4"
+   ],
+   [
+    "IV Pitch",
+    "ResPitch4"
+   ],
+   [
+    "IV Pitch Scale Degrees",
+    "ResPitchScaleDegrees4"
+   ],
+   [
+    "IV Tune",
+    "ResTune4"
+   ],
+   [
+    "IV Gain",
+    "ResGain4"
+   ],
+   [
+    "V On",
+    "ResOn5"
+   ],
+   [
+    "V Pitch",
+    "ResPitch5"
+   ],
+   [
+    "V Pitch Scale Degrees",
+    "ResPitchScaleDegrees5"
+   ],
+   [
+    "V Tune",
+    "ResTune5"
+   ],
+   [
+    "V Gain",
+    "ResGain5"
+   ]
+  ],
+  "tag": "Resonator"
+ },
+ "Roar": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Drive",
+    "Input_InputGain"
+   ],
+   [
+    "Tone Amt",
+    "Input_ToneAmount"
+   ],
+   [
+    "Tone Freq",
+    "Input_ToneFrequency"
+   ],
+   [
+    "Color On",
+    "Input_ColorOn"
+   ],
+   [
+    "Blend",
+    "Input_Blend"
+   ],
+   [
+    "Low Mid X-Over",
+    "Input_LowMidCrossover"
+   ],
+   [
+    "Mid High X-Over",
+    "Input_MidHighCrossover"
+   ],
+   [
+    "Stage 1 On",
+    "Stage1_On"
+   ],
+   [
+    "Shaper 1 On",
+    "Stage1_Shaper_On"
+   ],
+   [
+    "Shaper 1 Type",
+    "Stage1_Shaper_Type"
+   ],
+   [
+    "Shaper 1 Amt",
+    "Stage1_Shaper_Amount"
+   ],
+   [
+    "Shaper 1 Bias",
+    "Stage1_Shaper_Bias"
+   ],
+   [
+    "Shaper 1 Level",
+    "Stage1_Shaper_Trim"
+   ],
+   [
+    "Flt 1 On",
+    "Stage1_Filter_On"
+   ],
+   [
+    "Flt 1 Type",
+    "Stage1_Filter_Type"
+   ],
+   [
+    "Flt 1 Freq",
+    "Stage1_Filter_Frequency"
+   ],
+   [
+    "Flt 1 Res",
+    "Stage1_Filter_Resonance"
+   ],
+   [
+    "Flt 1 Morph",
+    "Stage1_Filter_Morph"
+   ],
+   [
+    "Flt 1 Peak",
+    "Stage1_Filter_PeakGain"
+   ],
+   [
+    "Flt 1 Pre On",
+    "Stage1_Filter_PreOn"
+   ],
+   [
+    "Stage 2 On",
+    "Stage2_On"
+   ],
+   [
+    "Shaper 2 On",
+    "Stage2_Shaper_On"
+   ],
+   [
+    "Shaper 2 Type",
+    "Stage2_Shaper_Type"
+   ],
+   [
+    "Shaper 2 Amt",
+    "Stage2_Shaper_Amount"
+   ],
+   [
+    "Shaper 2 Bias",
+    "Stage2_Shaper_Bias"
+   ],
+   [
+    "Shaper 2 Level",
+    "Stage2_Shaper_Trim"
+   ],
+   [
+    "Flt 2 On",
+    "Stage2_Filter_On"
+   ],
+   [
+    "Flt 2 Type",
+    "Stage2_Filter_Type"
+   ],
+   [
+    "Flt 2 Freq",
+    "Stage2_Filter_Frequency"
+   ],
+   [
+    "Flt 2 Res",
+    "Stage2_Filter_Resonance"
+   ],
+   [
+    "Flt 2 Morph",
+    "Stage2_Filter_Morph"
+   ],
+   [
+    "Flt 2 Peak",
+    "Stage2_Filter_PeakGain"
+   ],
+   [
+    "Flt 2 Pre On",
+    "Stage2_Filter_PreOn"
+   ],
+   [
+    "Stage 3 On",
+    "Stage3_On"
+   ],
+   [
+    "Shaper 3 On",
+    "Stage3_Shaper_On"
+   ],
+   [
+    "Shaper 3 Type",
+    "Stage3_Shaper_Type"
+   ],
+   [
+    "Shaper 3 Amt",
+    "Stage3_Shaper_Amount"
+   ],
+   [
+    "Shaper 3 Bias",
+    "Stage3_Shaper_Bias"
+   ],
+   [
+    "Shaper 3 Level",
+    "Stage3_Shaper_Trim"
+   ],
+   [
+    "Flt 3 On",
+    "Stage3_Filter_On"
+   ],
+   [
+    "Flt 3 Type",
+    "Stage3_Filter_Type"
+   ],
+   [
+    "Flt 3 Freq",
+    "Stage3_Filter_Frequency"
+   ],
+   [
+    "Flt 3 Res",
+    "Stage3_Filter_Resonance"
+   ],
+   [
+    "Flt 3 Morph",
+    "Stage3_Filter_Morph"
+   ],
+   [
+    "Flt 3 Peak",
+    "Stage3_Filter_PeakGain"
+   ],
+   [
+    "Flt 3 Pre On",
+    "Stage3_Filter_PreOn"
+   ],
+   [
+    "Feedback",
+    "Feedback_FeedbackAmount"
+   ],
+   [
+    "FB Time Mode",
+    "Feedback_FeedbackTimeMode"
+   ],
+   [
+    "FB Time",
+    "Feedback_FeedbackTime"
+   ],
+   [
+    "FB Synced",
+    "Feedback_FeedbackSyncedRate"
+   ],
+   [
+    "FB Note",
+    "Feedback_FeedbackNote"
+   ],
+   [
+    "FB Freq",
+    "Feedback_FeedbackFrequency"
+   ],
+   [
+    "FB Width",
+    "Feedback_FeedbackBandwidth"
+   ],
+   [
+    "FB Invert",
+    "Feedback_FeedbackInvert"
+   ],
+   [
+    "Fb Gate On",
+    "Feedback_FeedbackGateOn"
+   ],
+   [
+    "LFO 1 Mode",
+    "ModulationSources_Lfo1_RateMode"
+   ],
+   [
+    "LFO 1 Freq",
+    "ModulationSources_Lfo1_Rate"
+   ],
+   [
+    "LFO 1 Synced",
+    "ModulationSources_Lfo1_SyncedRate"
+   ],
+   [
+    "LFO 1 16th",
+    "ModulationSources_Lfo1_Sixteenth"
+   ],
+   [
+    "LFO 1 Wave",
+    "ModulationSources_Lfo1_Waveform"
+   ],
+   [
+    "LFO 1 Morph",
+    "ModulationSources_Lfo1_Morph"
+   ],
+   [
+    "LFO 1 Smooth",
+    "ModulationSources_Lfo1_SmoothingAmount"
+   ],
+   [
+    "LFO 2 Mode",
+    "ModulationSources_Lfo2_RateMode"
+   ],
+   [
+    "LFO 2 Freq",
+    "ModulationSources_Lfo2_Rate"
+   ],
+   [
+    "LFO 2 Synced",
+    "ModulationSources_Lfo2_SyncedRate"
+   ],
+   [
+    "LFO 2 16th",
+    "ModulationSources_Lfo2_Sixteenth"
+   ],
+   [
+    "LFO 2 Wave",
+    "ModulationSources_Lfo2_Waveform"
+   ],
+   [
+    "LFO 2 Morph",
+    "ModulationSources_Lfo2_Morph"
+   ],
+   [
+    "LFO 2 Smooth",
+    "ModulationSources_Lfo2_SmoothingAmount"
+   ],
+   [
+    "Env Gain",
+    "ModulationSources_Envelope_Amount"
+   ],
+   [
+    "Env Attack",
+    "ModulationSources_Envelope_Attack"
+   ],
+   [
+    "Env Hold On",
+    "ModulationSources_Envelope_HoldOn"
+   ],
+   [
+    "Env Release",
+    "ModulationSources_Envelope_Release"
+   ],
+   [
+    "Env Thresh",
+    "ModulationSources_Envelope_Threshold"
+   ],
+   [
+    "Env Freq",
+    "ModulationSources_Envelope_Frequency"
+   ],
+   [
+    "Env Width",
+    "ModulationSources_Envelope_Width"
+   ],
+   [
+    "Noise Mode",
+    "ModulationSources_Noise_RateMode"
+   ],
+   [
+    "Noise Freq",
+    "ModulationSources_Noise_Rate"
+   ],
+   [
+    "Noise Synced",
+    "ModulationSources_Noise_SyncedRate"
+   ],
+   [
+    "Noise 16th",
+    "ModulationSources_Noise_Sixteenth"
+   ],
+   [
+    "Noise Type",
+    "ModulationSources_Noise_Type"
+   ],
+   [
+    "Noise Smooth",
+    "ModulationSources_Noise_SmoothingAmount"
+   ],
+   [
+    "Global Mod Amt",
+    "GlobalModulationAmount"
+   ],
+   [
+    "Comp Amt",
+    "Output_CompressionAmount"
+   ],
+   [
+    "Comp Hp On",
+    "Output_CompressorHighpassFilterOn"
+   ],
+   [
+    "Output",
+    "Output_OutputGain"
+   ],
+   [
+    "Dry/Wet",
+    "Output_DryWet"
+   ],
+   [
+    "S/C On",
+    "AudioSideChain/OnOff"
+   ],
+   [
+    "S/C Gain",
+    "AudioSideChain/RoutedInput/Volume"
+   ],
+   [
+    "S/C Mix",
+    "AudioSideChain/DryWet"
+   ]
+  ],
+  "tag": "Roar"
+ },
+ "Saturator": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Drive",
+    "PreDrive"
+   ],
+   [
+    "Pre Dc Filter",
+    "PreDcFilter"
+   ],
+   [
+    "Type",
+    "Type"
+   ],
+   [
+    "Color On",
+    "ColorOn"
+   ],
+   [
+    "Color Amt Low",
+    "BaseDrive"
+   ],
+   [
+    "Color Freq",
+    "ColorFrequency"
+   ],
+   [
+    "Color Width",
+    "ColorWidth"
+   ],
+   [
+    "Color Amt Hi",
+    "ColorDepth"
+   ],
+   [
+    "Post Clip Mode",
+    "PostClip"
+   ],
+   [
+    "Output",
+    "PostDrive"
+   ],
+   [
+    "Dry/Wet",
+    "DryWet"
+   ],
+   [
+    "Threshold",
+    "BassShaperThreshold"
+   ],
+   [
+    "WS Drive",
+    "WsDrive"
+   ],
+   [
+    "WS Linearity",
+    "WsLin"
+   ],
+   [
+    "WS Curve",
+    "WsCurve"
+   ],
+   [
+    "WS Damp",
+    "WsDamp"
+   ],
+   [
+    "WS Period",
+    "WsPeriod"
+   ],
+   [
+    "WS Depth",
+    "WsDepth"
+   ]
+  ],
+  "tag": "Saturator"
+ },
+ "Simpler": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Snap",
+    "Player/LoopModulators/SampleStart"
+   ],
+   [
+    "Sample Selector",
+    "Player/LoopModulators/SampleLength"
+   ],
+   [
+    "S Start",
+    "Player/LoopModulators/LoopOn"
+   ],
+   [
+    "S Length",
+    "Player/LoopModulators/LoopLength"
+   ],
+   [
+    "S Loop On",
+    "Player/LoopModulators/LoopFade"
+   ],
+   [
+    "S Loop Length",
+    "Player/Reverse"
+   ],
+   [
+    "S Loop Fade",
+    "Player/Snap"
+   ],
+   [
+    "Spread",
+    "Player/SampleSelector"
+   ],
+   [
+    "Glide Mode",
+    "Player/SubOsc/IsOn"
+   ],
+   [
+    "Glide Time",
+    "Pitch/TransposeKey"
+   ],
+   [
+    "Transpose",
+    "Pitch/TransposeFine"
+   ],
+   [
+    "Detune",
+    "Pitch/PitchLfoAmount"
+   ],
+   [
+    "Pitch < LFO",
+    "Pitch/Envelope/IsOn"
+   ],
+   [
+    "Pe On",
+    "Filter/IsOn"
+   ],
+   [
+    "Pe < Env",
+    "Filter/Slot/Value/SimplerFilter/LegacyType"
+   ],
+   [
+    "Pe Attack",
+    "Filter/Slot/Value/SimplerFilter/Envelope/AttackTime"
+   ],
+   [
+    "Pe Decay",
+    "Filter/Slot/Value/SimplerFilter/Envelope/DecayTime"
+   ],
+   [
+    "Pe Sustain",
+    "Filter/Slot/Value/SimplerFilter/Envelope/SustainLevel"
+   ],
+   [
+    "Pe Release",
+    "Filter/Slot/Value/SimplerFilter/Envelope/ReleaseTime"
+   ],
+   [
+    "Volume",
+    "VolumeAndPan/Volume"
+   ],
+   [
+    "Vol < Vel",
+    "VolumeAndPan/VolumeVelScale"
+   ],
+   [
+    "Vol < LFO",
+    "VolumeAndPan/VolumeLfoAmount"
+   ],
+   [
+    "Pan",
+    "VolumeAndPan/Panorama"
+   ],
+   [
+    "Pan < Rnd",
+    "VolumeAndPan/PanoramaRnd"
+   ],
+   [
+    "Pan < LFO",
+    "VolumeAndPan/PanoramaLfoAmount"
+   ],
+   [
+    "Ve Attack",
+    "VolumeAndPan/Envelope/AttackTime"
+   ],
+   [
+    "Ve Decay",
+    "VolumeAndPan/Envelope/DecayTime"
+   ],
+   [
+    "Ve Sustain",
+    "VolumeAndPan/Envelope/SustainLevel"
+   ],
+   [
+    "Ve Release",
+    "VolumeAndPan/Envelope/ReleaseTime"
+   ],
+   [
+    "Ve Mode",
+    "VolumeAndPan/Envelope/ReleaseLevel"
+   ],
+   [
+    "Ve Loop",
+    "VolumeAndPan/Envelope/ReleaseSlope"
+   ],
+   [
+    "Ve Retrig",
+    "VolumeAndPan/Envelope/LoopMode"
+   ],
+   [
+    "Fade In",
+    "VolumeAndPan/Envelope/LoopTime"
+   ],
+   [
+    "Trigger Mode",
+    "VolumeAndPan/Envelope/RepeatTime"
+   ],
+   [
+    "Fade Out",
+    "VolumeAndPan/Envelope/TimeVelScale"
+   ],
+   [
+    "F On",
+    "VolumeAndPan/OneShotEnvelope/FadeInTime"
+   ],
+   [
+    "Filter Type",
+    "VolumeAndPan/OneShotEnvelope/SustainMode"
+   ],
+   [
+    "Filter Circuit - LP/HP",
+    "VolumeAndPan/OneShotEnvelope/FadeOutTime"
+   ],
+   [
+    "Filter Circuit - BP/NO/Morph",
+    "AuxEnv/IsOn"
+   ],
+   [
+    "Filter Slope",
+    "Lfo/IsOn"
+   ],
+   [
+    "Filter Freq",
+    "Lfo/Slot/Value/SimplerLfo/Type"
+   ],
+   [
+    "Filter Res",
+    "Lfo/Slot/Value/SimplerLfo/Frequency"
+   ],
+   [
+    "Filter Morph",
+    "Lfo/Slot/Value/SimplerLfo/RateType"
+   ],
+   [
+    "Filter Drive",
+    "Lfo/Slot/Value/SimplerLfo/BeatRate"
+   ],
+   [
+    "Fe On",
+    "Lfo/Slot/Value/SimplerLfo/StereoMode"
+   ],
+   [
+    "Fe < Env",
+    "Lfo/Slot/Value/SimplerLfo/Spin"
+   ],
+   [
+    "Fe Attack",
+    "Lfo/Slot/Value/SimplerLfo/Phase"
+   ],
+   [
+    "Fe Decay",
+    "Lfo/Slot/Value/SimplerLfo/Offset"
+   ],
+   [
+    "Fe Sustain",
+    "Lfo/Slot/Value/SimplerLfo/FrequencyKeyScale"
+   ],
+   [
+    "Fe Release",
+    "Lfo/Slot/Value/SimplerLfo/Smooth"
+   ],
+   [
+    "Filt < Key",
+    "Lfo/Slot/Value/SimplerLfo/Attack"
+   ],
+   [
+    "Filt < Vel",
+    "Lfo/Slot/Value/SimplerLfo/Retrigger"
+   ],
+   [
+    "Filt < LFO",
+    "Lfo/Slot/Value/SimplerLfo/Width"
+   ],
+   [
+    "L On",
+    "AuxLfos.0/IsOn"
+   ],
+   [
+    "L Wave",
+    "AuxLfos.1/IsOn"
+   ],
+   [
+    "L Sync",
+    "Globals/SpreadAmount"
+   ],
+   [
+    "L Rate",
+    "Globals/KeyZoneShift"
+   ],
+   [
+    "L Sync Rate",
+    "Globals/PortamentoMode"
+   ],
+   [
+    "L R < Key",
+    "Globals/PortamentoTime"
+   ],
+   [
+    "L Attack",
+    "Globals/EnvScale/EnvTime"
+   ],
+   [
+    "L Retrig",
+    "Globals/EnvScale/EnvTimeKeyScale"
+   ],
+   [
+    "L Offset",
+    "Globals/EnvScale/EnvTimeIncludeAttack"
+   ]
+  ],
+  "tag": "OriginalSimpler"
+ },
+ "Utility": {
+  "params": [
+   [
+    "Device On",
+    "On"
+   ],
+   [
+    "Left Inv",
+    "PhaseInvertL"
+   ],
+   [
+    "Right Inv",
+    "PhaseInvertR"
+   ],
+   [
+    "Channel Mode",
+    "ChannelMode"
+   ],
+   [
+    "Stereo Width",
+    "StereoWidth"
+   ],
+   [
+    "Mono",
+    "Mono"
+   ],
+   [
+    "Bass Mono",
+    "BassMono"
+   ],
+   [
+    "Bass Freq",
+    "BassMonoFrequency"
+   ],
+   [
+    "Balance",
+    "Balance"
+   ],
+   [
+    "Output",
+    "Gain"
+   ],
+   [
+    "Mute",
+    "Mute"
+   ],
+   [
+    "DC Filter",
+    "DcFilter"
+   ]
+  ],
+  "tag": "StereoGain"
+ }
+}

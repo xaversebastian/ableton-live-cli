@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ableton-live-cli": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/ableton-live-cli", "python", "-m", "server"],
+      "env": { "ABLETON_LIVE_CLI_PRESET_FOLDER": "live-cli" }
+    }
+  }
+}
