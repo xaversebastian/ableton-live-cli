@@ -4,6 +4,10 @@
 #   song.tracks.3.name
 #   song.tracks.3.mixer_device.sends.0.value
 # Roots: song, app, view.
+# A segment that starts with "_" is refused: LOM attributes never do, and
+# `__class__` / `__globals__` would reach arbitrary Python in Live's process.
+# Every path, every {"$ref": ...} and every set/call target runs through
+# resolve(), so the check lives only there.
 # A set value or call argument of the form {"$ref": "<path>"} is replaced by
 # the LOM object at that path, for setters and methods that want a Live
 # object (RoutingType, DeviceParameter, Clip) instead of a plain value.
@@ -30,6 +34,8 @@ def resolve(cs, song, path):
     cur = _root(cs, song, parts[0])
     parent, last = None, None
     for seg in parts[1:]:
+        if seg.startswith("_"):
+            raise ValueError("path segment %r not allowed: segments starting with '_' are not part of the LOM" % seg)
         parent, last = cur, seg
         if seg.lstrip("-").isdigit():
             cur = cur[int(seg)]

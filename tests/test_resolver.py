@@ -111,6 +111,34 @@ class PathWalkingTests(ResolverTestCase):
                     self.get(path)
 
 
+class UnderscoreSegmentTests(ResolverTestCase):
+    """Segments starting with "_" would reach Python internals (`__class__`,
+    `__globals__`) of Live's process; every entry point refuses them."""
+
+    def test_dunder_and_private_segments_are_refused_everywhere(self):
+        for path in ("song.__class__", "song.tracks.0.__init__", "song.__init__.__globals__",
+                     "song._private", "song.tracks.__class__.__mro__"):
+            with self.subTest(path=path):
+                with self.assertRaisesRegex(ValueError, "not allowed"):
+                    self.get(path)
+                with self.assertRaisesRegex(ValueError, "not allowed"):
+                    resolver.op_info(self.cs, self.song, path)
+                with self.assertRaisesRegex(ValueError, "not allowed"):
+                    resolver.op_set(self.cs, self.song, path, 1)
+                with self.assertRaisesRegex(ValueError, "not allowed"):
+                    resolver.op_call(self.cs, self.song, path, [])
+
+    def test_ref_arguments_are_checked_too(self):
+        with self.assertRaisesRegex(ValueError, "not allowed"):
+            resolver.op_set(self.cs, self.song, "song.tempo", {"$ref": "song.__class__"})
+        with self.assertRaisesRegex(ValueError, "not allowed"):
+            resolver.op_call(self.cs, self.song, "song.create_midi_track", [{"$ref": "song.tracks.0.__dict__"}])
+
+    def test_normal_paths_still_work(self):
+        self.assertEqual(self.get("song.tempo"), 128.0)
+        self.assertEqual(self.get("song.tracks.-1.name"), "HATS")
+
+
 class SerializationTests(ResolverTestCase):
     def test_depth_controls_how_far_nested_collections_expand(self):
         self.song.pair = (1.5, "x")  # tuples (as Live returns them) become lists
